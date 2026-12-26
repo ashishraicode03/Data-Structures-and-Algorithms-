@@ -236,6 +236,7 @@
 | [0088-merge-sorted-array](https://github.com/ashishraicode03/Data-Structures-and-Algorithms-/tree/master/0088-merge-sorted-array) |
 | [0119-pascals-triangle-ii](https://github.com/ashishraicode03/Data-Structures-and-Algorithms-/tree/master/0119-pascals-triangle-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/ashishraicode03/Data-Structures-and-Algorithms-/tree/master/0128-longest-consecutive-sequence) |
+| [0135-candy](https://github.com/ashishraicode03/Data-Structures-and-Algorithms-/tree/master/0135-candy) |
 | [0139-word-break](https://github.com/ashishraicode03/Data-Structures-and-Algorithms-/tree/master/0139-word-break) |
 | [0149-max-points-on-a-line](https://github.com/ashishraicode03/Data-Structures-and-Algorithms-/tree/master/0149-max-points-on-a-line) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ashishraicode03/Data-Structures-and-Algorithms-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -501,6 +502,7 @@
 | ------- |
 | [0045-jump-game-ii](https://github.com/ashishraicode03/Data-Structures-and-Algorithms-/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/ashishraicode03/Data-Structures-and-Algorithms-/tree/master/0055-jump-game) |
+| [0135-candy](https://github.com/ashishraicode03/Data-Structures-and-Algorithms-/tree/master/0135-candy) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/ashishraicode03/Data-Structures-and-Algorithms-/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0502-ipo](https://github.com/ashishraicode03/Data-Structures-and-Algorithms-/tree/master/0502-ipo) |
 | [0678-valid-parenthesis-string](https://github.com/ashishraicode03/Data-Structures-and-Algorithms-/tree/master/0678-valid-parenthesis-string) |
